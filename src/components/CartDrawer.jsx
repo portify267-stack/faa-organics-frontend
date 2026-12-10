@@ -176,7 +176,7 @@ export default function CartDrawer() {
 
             <button
               type="button"
-              className="btn btn-primary w-full"
+              className="btn btn-primary w-full !text-lg md:!text-xl !font-semibold"
               id="checkout-btn"
               onClick={openCheckout}
             >
