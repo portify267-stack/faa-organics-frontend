@@ -3142,68 +3142,64 @@ textarea.form-control {
 
 
     /* ==========================================================================
-   CART DRAWER — SCALED DOWN COMPACT (15-20% REDUCTION & 4-ITEM CAP)
+   CART DRAWER — ROOMY & PROMINENT SIZING
    ========================================================================== */
 
-    /* --- Drawer: fixed-column flex, proportional compact width --- */
+    /* --- Drawer: fixed-column flex, roomy width --- */
     .cart-drawer {
         width: 100%;
-        max-width: 340px;
+        max-width: 480px;
         display: flex;
         flex-direction: column;
         height: 100%;
         overflow: hidden;
     }
 
-    /* --- Header: neat & compact --- */
+    /* --- Header: spacious & clear --- */
     .cart-header {
         flex-shrink: 0;
-        padding: 8px 12px;
+        padding: 18px 24px;
         min-height: unset;
     }
 
     .cart-header h3 {
-        font-size: 0.92rem;
+        font-size: 1.35rem;
         font-weight: 600;
         letter-spacing: 0.2px;
         margin: 0;
     }
 
     .cart-close-btn {
-        font-size: 1.25rem;
+        font-size: 1.75rem;
         line-height: 1;
-        padding: 2px 4px;
+        padding: 4px 6px;
     }
 
-    /* --- Promotional Banners (Free Gift & Free Shipping): slim pill style --- */
+    /* --- Promotional Banners (Free Gift & Free Shipping) --- */
     .cart-threshold-banner {
         flex-shrink: 0;
-        margin: 2px 10px;
-        padding: 4px 8px;
-        font-size: 0.66rem;
-        line-height: 1.25;
-        border-radius: 4px;
+        margin: 6px 20px;
+        padding: 8px 12px;
+        font-size: 0.84rem;
+        line-height: 1.3;
+        border-radius: 6px;
     }
 
     .threshold-progress-bar {
-        height: 3px;
-        margin-top: 3px;
+        height: 4px;
+        margin-top: 5px;
         border-radius: 2px;
     }
 
-    /* --- Cart Body: Max 4 Visible Items in Viewport ---
-   Each card ≈ 64px tall + 5px gap = ~271px for 4 cards.
-   Cap max-height at 275px so 1-4 items show with zero scrolling,
-   and 5+ items trigger internal scroll smoothly without expanding drawer.
-   -------------------------------------------------------------------------- */
+    /* --- Cart Body: Smooth scrollable area --- */
     .cart-body {
         flex-shrink: 1;
-        flex-grow: 0;
+        flex-grow: 1;
         overflow-y: auto;
         overflow-x: hidden;
-        padding: 6px 10px;
-        gap: 5px;
-        max-height: 275px;
+        padding: 14px 20px;
+        gap: 12px;
+        max-height: none;
         -webkit-overflow-scrolling: touch;
         scrollbar-width: thin;
         scrollbar-color: var(--color-border) transparent;
@@ -3224,53 +3220,53 @@ textarea.form-control {
 
     /* --- Individual Cart Item Card --- */
     .cart-item {
-        gap: 6px;
-        padding-bottom: 6px;
+        gap: 12px;
+        padding-bottom: 12px;
         border-bottom: 1px solid var(--color-border);
         align-items: flex-start;
     }
 
-    /* --- Product Thumbnail: 38×38 px --- */
+    /* --- Product Thumbnail: 64×64 px --- */
     .cart-item-img-wrap {
-        width: 38px;
-        height: 38px;
-        min-width: 38px;
-        min-height: 38px;
-        border-radius: 4px;
+        width: 64px;
+        height: 64px;
+        min-width: 64px;
+        min-height: 64px;
+        border-radius: 6px;
         flex-shrink: 0;
     }
 
-    /* --- Free Gift Icon Wrap & Styling (Ultra-Compact) --- */
+    /* --- Free Gift Icon Wrap & Styling --- */
     .cart-item-free-gift {
-        padding: 4px 6px;
-        border-radius: 4px;
+        padding: 8px 10px;
+        border-radius: 6px;
         margin: 0;
     }
 
     .free-gift-icon-wrap {
-        width: 38px !important;
-        height: 38px !important;
-        min-width: 38px !important;
-        min-height: 38px !important;
-        border-radius: 4px;
+        width: 64px !important;
+        height: 64px !important;
+        min-width: 64px !important;
+        min-height: 64px !important;
+        border-radius: 6px;
         flex-shrink: 0;
     }
 
     .free-gift-icon {
-        font-size: 1.1rem !important;
+        font-size: 1.5rem !important;
     }
 
     .free-gift-price {
-        font-size: 0.76rem !important;
+        font-size: 0.90rem !important;
         font-weight: 700 !important;
         color: #16a34a !important;
     }
 
     /* --- Product Name: 2-line clamp --- */
     .cart-item-name {
-        font-size: 0.74rem;
-        line-height: 1.2;
-        margin-bottom: 2px;
+        font-size: 0.98rem;
+        line-height: 1.3;
+        margin-bottom: 4px;
         display: -webkit-box;
         -webkit-line-clamp: 2;
         line-clamp: 2;
@@ -3280,9 +3276,9 @@ textarea.form-control {
 
     /* --- Weight / Meta --- */
     .cart-item-meta {
-        font-size: 0.62rem;
-        margin-bottom: 3px;
-        line-height: 1.15;
+        font-size: 0.80rem;
+        margin-bottom: 6px;
+        line-height: 1.2;
     }
 
     /* --- Bottom Row: Stepper + Price + Remove Button --- */
@@ -3290,20 +3286,20 @@ textarea.form-control {
         display: flex;
         justify-content: space-between;
         align-items: center;
-        gap: 4px;
+        gap: 8px;
     }
 
-    /* --- Quantity Stepper: Minimal & Precise --- */
+    /* --- Quantity Stepper --- */
     .quantity-stepper {
-        border-radius: 3px;
+        border-radius: 4px;
         display: inline-flex;
         align-items: center;
     }
 
     .stepper-btn {
-        width: 19px;
-        height: 19px;
-        font-size: 0.72rem;
+        width: 26px;
+        height: 26px;
+        font-size: 0.90rem;
         line-height: 1;
         display: flex;
         align-items: center;
@@ -3311,14 +3307,14 @@ textarea.form-control {
     }
 
     .stepper-value {
-        width: 15px;
-        font-size: 0.68rem;
+        width: 22px;
+        font-size: 0.85rem;
         text-align: center;
     }
 
     /* --- Item Price --- */
     .cart-item-price {
-        font-size: 0.78rem;
+        font-size: 1.0rem;
         font-weight: 600;
         color: var(--color-highlight);
         white-space: nowrap;
@@ -3326,33 +3322,33 @@ textarea.form-control {
 
     /* --- Remove × Button --- */
     .cart-item-remove {
-        font-size: 0.85rem;
-        padding: 0 2px;
+        font-size: 1.05rem;
+        padding: 2px 6px;
         line-height: 1;
     }
 
     /* --- Empty Cart State --- */
     .empty-cart-view {
         height: auto;
-        min-height: 150px;
-        padding: 10px 0;
+        min-height: 220px;
+        padding: 20px 0;
     }
 
     .empty-cart-icon {
-        font-size: 1.8rem;
-        margin-bottom: 6px;
+        font-size: 2.5rem;
+        margin-bottom: 12px;
     }
 
     .empty-cart-view p {
-        font-size: 0.74rem;
-        margin-bottom: 10px;
+        font-size: 0.92rem;
+        margin-bottom: 16px;
     }
 
     /* --- Cart Footer: Fixed Bottom Summary --- */
     .cart-footer {
         flex-shrink: 0;
         margin-top: auto;
-        padding: 8px 10px 10px;
+        padding: 16px 24px 20px;
         background-color: var(--color-white);
         border-top: 1px solid var(--color-border);
         box-shadow: 0 -2px 10px rgba(46, 42, 38, 0.05);
@@ -3363,32 +3359,32 @@ textarea.form-control {
     .cart-total-row {
         display: flex;
         justify-content: space-between;
-        margin-bottom: 2px;
-        font-size: 0.72rem;
+        margin-bottom: 6px;
+        font-size: 0.92rem;
     }
 
     .cart-total-row {
-        margin-top: 4px;
-        padding-top: 4px;
+        margin-top: 10px;
+        padding-top: 10px;
         border-top: 1px solid var(--color-border);
-        font-size: 0.80rem;
+        font-size: 1.05rem;
         font-weight: 600;
     }
 
     .total-value {
-        font-size: 0.90rem;
+        font-size: 1.25rem;
         font-weight: 700;
     }
 
     /* --- Footer Buttons (Proceed to Checkout & Continue Shopping) --- */
     .cart-footer .btn {
-        margin-top: 4px;
-        padding: 6px 8px;
-        font-size: 0.74rem;
-        letter-spacing: 0.5px;
+        margin-top: 8px;
+        padding: 11px 16px;
+        font-size: 0.92rem;
+        letter-spacing: 0.6px;
         height: auto;
         min-height: unset;
-        line-height: 1.3;
+        line-height: 1.35;
     }
 
     /* ==========================================================================
@@ -3400,67 +3396,67 @@ textarea.form-control {
         }
 
         .cart-header {
-            padding: 7px 10px;
+            padding: 14px 16px;
         }
 
         .cart-header h3 {
-            font-size: 0.85rem;
+            font-size: 1.15rem;
         }
 
         .cart-close-btn {
-            font-size: 1.2rem;
+            font-size: 1.5rem;
         }
 
         .cart-threshold-banner {
-            margin: 2px 8px;
-            padding: 3px 7px;
-            font-size: 0.63rem;
+            margin: 4px 14px;
+            padding: 6px 10px;
+            font-size: 0.78rem;
         }
 
         .cart-body {
-            padding: 5px 8px;
-            gap: 4px;
-            max-height: 250px;
+            padding: 10px 14px;
+            gap: 10px;
+            max-height: none;
         }
 
         .cart-item-img-wrap,
         .free-gift-icon-wrap {
-            width: 34px !important;
-            height: 34px !important;
-            min-width: 34px !important;
-            min-height: 34px !important;
+            width: 52px !important;
+            height: 52px !important;
+            min-width: 52px !important;
+            min-height: 52px !important;
         }
 
         .cart-item-name {
-            font-size: 0.70rem;
+            font-size: 0.90rem;
         }
 
         .cart-item-meta {
-            font-size: 0.60rem;
+            font-size: 0.75rem;
         }
 
         .stepper-btn {
-            width: 17px;
-            height: 17px;
-            font-size: 0.68rem;
+            width: 24px;
+            height: 24px;
+            font-size: 0.85rem;
         }
 
         .stepper-value {
-            width: 13px;
-            font-size: 0.64rem;
+            width: 20px;
+            font-size: 0.80rem;
         }
 
         .cart-item-price {
-            font-size: 0.74rem;
+            font-size: 0.92rem;
         }
 
         .cart-footer {
-            padding: 6px 8px 8px;
+            padding: 12px 16px 16px;
         }
 
         .cart-footer .btn {
-            padding: 5px 6px;
-            font-size: 0.70rem;
+            padding: 10px 14px;
+            font-size: 0.88rem;
         }
     }
 
