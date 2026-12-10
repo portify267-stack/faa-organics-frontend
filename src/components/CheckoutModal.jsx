@@ -326,7 +326,7 @@ export default function CheckoutModal() {
                       color: '#b91c1c',
                       borderRadius: '8px',
                       padding: '10px 14px',
-                      fontSize: '0.875rem',
+                      fontSize: '0.95rem',
                       marginBottom: '12px',
                     }}
                   >
@@ -362,7 +362,7 @@ export default function CheckoutModal() {
                   <div key={item.id} className="checkout-summary-item-card">
                     <span className="checkout-item-name-qty">
                       {item.qty}x {item.name}{' '}
-                      <small style={{ display: 'block', color: 'var(--color-text-muted)', fontSize: '0.75rem' }}>
+                      <small style={{ display: 'block', color: 'var(--color-text-muted)', fontSize: '0.85rem' }}>
                         ({item.weight})
                       </small>
                     </span>

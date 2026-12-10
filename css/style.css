@@ -2022,11 +2022,28 @@ textarea.form-control {
 }
 
 .checkout-title {
-    font-size: 1.6rem;
+    font-size: 1.85rem;
     margin-bottom: 20px;
     color: var(--color-text-main);
     border-bottom: 1px solid var(--color-border);
     padding-bottom: 12px;
+}
+
+.checkout-form .form-label {
+    font-size: 0.95rem;
+}
+
+.checkout-form .form-control {
+    font-size: 1rem;
+}
+
+.checkout-form .error-message {
+    font-size: 0.85rem;
+}
+
+.checkout-submit-wrapper #confirm-order-btn {
+    font-size: 1.05rem;
+    font-weight: 600;
 }
 
 .checkout-form-column {
@@ -2046,7 +2063,7 @@ textarea.form-control {
 }
 
 .summary-title {
-    font-size: 1.25rem;
+    font-size: 1.45rem;
     margin-bottom: 16px;
     border-bottom: 1px solid var(--color-border);
     padding-bottom: 10px;
@@ -2080,7 +2097,7 @@ textarea.form-control {
 .checkout-summary-item-card {
     display: flex;
     justify-content: space-between;
-    font-size: 0.85rem;
+    font-size: 0.98rem;
     margin-bottom: 12px;
     padding-bottom: 12px;
     border-bottom: 1px dashed var(--color-border);
@@ -2105,22 +2122,24 @@ textarea.form-control {
 .summary-total-row {
     display: flex;
     justify-content: space-between;
-    font-size: 0.9rem;
+    font-size: 1.02rem;
     margin-bottom: 10px;
 }
 
-.summary-total-row.final-total {
+.summary-total-row.final-total,
+.summary-total-row.grand-total {
     margin-top: 16px;
     padding-top: 16px;
     border-top: 1px solid var(--color-border);
-    font-size: 1.15rem;
+    font-size: 1.25rem;
     font-weight: 600;
 }
 
-.summary-total-row.final-total span:nth-child(2) {
+.summary-total-row.final-total span:nth-child(2),
+.summary-total-row.grand-total strong {
     color: var(--color-highlight);
     font-family: var(--font-heading);
-    font-size: 1.45rem;
+    font-size: 1.6rem;
 }
 
 /* Assurances */
@@ -2136,6 +2155,7 @@ textarea.form-control {
     display: flex;
     gap: 12px;
     align-items: flex-start;
+    font-size: 0.95rem;
 }
 
 .assurance-item .icon {
@@ -3497,7 +3517,7 @@ textarea.form-control {
 
         /* --- Section Headings --- */
         .checkout-title {
-            font-size: 1.1rem;
+            font-size: 1.28rem;
             font-weight: 600;
             margin-bottom: 10px;
             padding-bottom: 6px;
@@ -3505,7 +3525,7 @@ textarea.form-control {
         }
 
         .summary-title {
-            font-size: 1.0rem;
+            font-size: 1.18rem;
             font-weight: 600;
             margin-bottom: 8px;
             padding-bottom: 6px;
@@ -3524,7 +3544,7 @@ textarea.form-control {
         }
 
         .checkout-form .form-label {
-            font-size: 0.70rem;
+            font-size: 0.85rem;
             font-weight: 600;
             margin-bottom: 2px;
             line-height: 1.2;
@@ -3532,7 +3552,7 @@ textarea.form-control {
 
         .checkout-form .form-control {
             padding: 7px 9px;
-            font-size: 0.78rem;
+            font-size: 0.92rem;
             border-radius: var(--radius-sm);
             height: auto;
             min-height: unset;
@@ -3541,14 +3561,14 @@ textarea.form-control {
 
         .checkout-form select.form-control {
             padding: 7px 9px;
-            font-size: 0.78rem;
+            font-size: 0.92rem;
         }
 
         .checkout-form textarea.form-control#shipping-address {
             min-height: 48px;
             height: 48px;
             padding: 6px 9px;
-            font-size: 0.78rem;
+            font-size: 0.92rem;
             resize: none;
         }
 
@@ -3556,7 +3576,7 @@ textarea.form-control {
             min-height: 38px;
             height: 38px;
             padding: 5px 9px;
-            font-size: 0.78rem;
+            font-size: 0.92rem;
             resize: none;
         }
 
@@ -3570,7 +3590,7 @@ textarea.form-control {
         }
 
         .checkout-form .error-message:not(:empty) {
-            font-size: 0.65rem;
+            font-size: 0.78rem;
             margin-top: 2px;
             min-height: unset;
             display: block;
@@ -3584,7 +3604,7 @@ textarea.form-control {
 
         .checkout-submit-wrapper #confirm-order-btn {
             padding: 8px 12px;
-            font-size: 0.80rem;
+            font-size: 0.98rem;
             font-weight: 600;
             letter-spacing: 0.5px;
             min-height: unset;
@@ -3610,24 +3630,24 @@ textarea.form-control {
             display: flex;
             justify-content: space-between;
             align-items: flex-start;
-            font-size: 0.72rem;
+            font-size: 0.88rem;
             margin-bottom: 5px;
             padding-bottom: 5px;
             gap: 6px;
         }
 
         .checkout-item-name-qty {
-            font-size: 0.72rem;
-            line-height: 1.2;
+            font-size: 0.88rem;
+            line-height: 1.25;
         }
 
         .checkout-item-name-qty small {
-            font-size: 0.62rem !important;
+            font-size: 0.76rem !important;
             margin-top: 1px;
         }
 
         .checkout-item-total-price {
-            font-size: 0.74rem;
+            font-size: 0.90rem;
             font-weight: 600;
             white-space: nowrap;
         }
@@ -3635,7 +3655,7 @@ textarea.form-control {
         .checkout-free-gift {
             padding: 4px 6px;
             margin-bottom: 5px;
-            font-size: 0.70rem;
+            font-size: 0.86rem;
         }
 
         /* --- Order Summary Totals --- */
@@ -3645,19 +3665,21 @@ textarea.form-control {
         }
 
         .summary-total-row {
-            font-size: 0.72rem;
+            font-size: 0.88rem;
             margin-bottom: 3px;
         }
 
-        .summary-total-row.final-total {
+        .summary-total-row.final-total,
+        .summary-total-row.grand-total {
             margin-top: 5px;
             padding-top: 5px;
-            font-size: 0.82rem;
+            font-size: 0.98rem;
             font-weight: 600;
         }
 
-        .summary-total-row.final-total span:nth-child(2) {
-            font-size: 0.98rem;
+        .summary-total-row.final-total span:nth-child(2),
+        .summary-total-row.grand-total strong {
+            font-size: 1.18rem;
         }
 
         /* --- Assurances / Badges --- */
@@ -3669,20 +3691,21 @@ textarea.form-control {
         .assurance-item {
             gap: 6px;
             align-items: flex-start;
+            font-size: 0.85rem;
         }
 
         .assurance-item .icon {
-            font-size: 0.88rem;
+            font-size: 1.02rem;
             line-height: 1.2;
         }
 
         .assurance-item h6 {
-            font-size: 0.70rem;
+            font-size: 0.84rem;
             margin-bottom: 1px;
         }
 
         .assurance-item p {
-            font-size: 0.62rem;
+            font-size: 0.76rem;
             line-height: 1.25;
         }
     }
@@ -3701,21 +3724,21 @@ textarea.form-control {
         }
 
         .checkout-title {
-            font-size: 1.02rem;
+            font-size: 1.20rem;
         }
 
         .summary-title {
-            font-size: 0.92rem;
+            font-size: 1.10rem;
         }
 
         .checkout-form .form-control {
             padding: 6px 8px;
-            font-size: 0.75rem;
+            font-size: 0.88rem;
         }
 
         .checkout-submit-wrapper #confirm-order-btn {
             padding: 7px 10px;
-            font-size: 0.76rem;
+            font-size: 0.94rem;
         }
     }
 
